@@ -1,7 +1,10 @@
 {
   "maintenance": false,
-  "message": "",
+  "maintenance_message": "Maintenance Soon",
+  "update_message": "New Update Coming",
   "latest_version": "1.2.5",
-  "update_url": "",
-  "force_update": false
+  "update_link": "",
+  "force_update": false,
+  "message": "",
+  "update_url": ""
 }
