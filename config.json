@@ -1,5 +1,5 @@
 {
-  "maintenance": false,
+  "maintenance": true,
   "maintenance_message": "Maintenance Soon",
   "update_message": "New Update Coming",
   "latest_version": "1.2.5",
