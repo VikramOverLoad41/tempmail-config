@@ -1,6 +1,6 @@
 {
-  "maintenance": false,
-  "maintenance_message": "",
+  "maintenance": true,
+  "maintenance_message": "AA RHA HAI NYA UPDATE",
   "update_message": "",
   "latest_version": "1.2.5",
   "update_link": "",
