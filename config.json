@@ -1,7 +1,7 @@
 {
   "maintenance": false,
   "maintenance_message": "",
-  "update_message": "New Update Coming",
+  "update_message": "",
   "latest_version": "1.2.5",
   "update_link": "",
   "force_update": false,
