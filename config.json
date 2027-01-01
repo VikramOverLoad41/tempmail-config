@@ -4,7 +4,7 @@
   "update_message": "A big update is here! Version 1.5.0 brings a faster and smoother experience, a built-in browser, instant OTP alerts, email expiry timer with Restore, and a brand new professional design. Update now to enjoy the best Temp Mail experience.",
   "latest_version": "1.5.0",
   "update_link": "https://github.com/VikramOverLoad41/tempmail-config/releases/download/v1.5.0/VikramTrader.Temp.Mail.v1.5.0.apk",
-  "force_update": false,
+  "force_update": true,
   "message": "",
   "update_url": ""
 }
