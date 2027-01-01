@@ -1,5 +1,5 @@
 {
-  "maintenance": true,
+  "maintenance": false,
   "maintenance_message": "The app is temporarily unavailable. Please check back shortly.",
   "update_message": "",
   "latest_version": "1.2.5",
