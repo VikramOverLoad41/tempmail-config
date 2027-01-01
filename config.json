@@ -1,5 +1,5 @@
 {
-  "maintenance": true,
+  "maintenance": false,
   "maintenance_message": "Scheduled maintenance in progress. We will be back soon.",
   "update_message": "",
   "latest_version": "1.2.5",
